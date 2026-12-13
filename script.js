@@ -4,7 +4,7 @@ window.addEventListener('scroll',()=>{nav?.classList.toggle('scrolled',window.sc
 reveal();
 document.querySelectorAll('details').forEach((item)=>item.addEventListener('toggle',()=>{if(!item.open)return;document.querySelectorAll('details[open]').forEach((other)=>{if(other!==item)other.open=false})}));
 const scan=document.getElementById('scanButton');
-scan?.addEventListener('click',()=>{scan.textContent='Scanning page…';scan.style.color='#aeeeff';setTimeout(()=>{scan.innerHTML='<span>✓</span> Page scanned';scan.style.color=''},900)});
+scan?.addEventListener('click',()=>{scan.textContent='Scanning page…';scan.style.color='#c25a48';setTimeout(()=>{scan.innerHTML='<span>✓</span> Page scanned';scan.style.color=''},900)});
 
 const steps=document.getElementById('install-steps');
 const showSteps=()=>{steps?.classList.add('show','visible');setTimeout(()=>steps?.scrollIntoView({behavior:'smooth',block:'center'}),120)};
