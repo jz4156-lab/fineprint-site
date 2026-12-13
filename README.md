@@ -2,7 +2,7 @@
 
 FinePrint is a Chrome extension that spots subscription and free-trial terms before you pay: what you're charged today, what you'll be charged after, when it renews, and when to cancel. It can remind you before the deadline and help you cancel.
 
-**Website & download:** https://sophiezhang628.github.io/fineprint/
+**Website & download:** https://jz4156-lab.github.io/fineprint-site/
 
 ## Install (about a minute)
 
